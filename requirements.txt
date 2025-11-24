@@ -1,0 +1,5 @@
+streamlit==1.26.0
+Pillow==9.5.0
+# BLIP model optional — only if you want server-side captioning with BLIP:
+torch   # (leave unspecified; installing torch in Streamlit Cloud may be heavy)
+git+https://github.com/salesforce/BLIP.git
